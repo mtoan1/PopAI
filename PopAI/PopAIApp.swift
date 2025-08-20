@@ -106,7 +106,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         statusBarItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         
         if let button = statusBarItem.button {
-            button.image = NSImage(systemSymbolName: "sparkles", accessibilityDescription: "Mimo AI")
+            button.image = NSImage(systemSymbolName: "sparkles", accessibilityDescription: "PopAI")
             button.action = #selector(statusBarButtonClicked)
             button.target = self
         }
@@ -116,7 +116,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
 
         // Main popup shortcut
         let mainShortcut = shortcutConfiguration.mainPopupShortcut
-        let mainMenuItem = NSMenuItem(title: "Show Mimo AI", action: #selector(showPopup), keyEquivalent: keyEquivalentString(for: mainShortcut))
+        let mainMenuItem = NSMenuItem(title: "Show PopAI", action: #selector(showPopup), keyEquivalent: keyEquivalentString(for: mainShortcut))
         mainMenuItem.keyEquivalentModifierMask = modifierFlagsForMenu(for: mainShortcut)
         menu.addItem(mainMenuItem)
 
@@ -142,7 +142,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         setupGlobalEventMonitor()
         
         // Start periodic check for accessibility permissions
-        startAccessibilityPermissionCheck()
+//        startAccessibilityPermissionCheck()
     }
     
     private func setupLocalEventMonitor() {
@@ -324,7 +324,7 @@ class AppDelegate: NSObject, NSApplicationDelegate {
     private func showAccessibilityAlert() {
         let alert = NSAlert()
         alert.messageText = "Accessibility Permission Required"
-        alert.informativeText = "To use the global Option+Space shortcut, please grant accessibility permissions to Mimo AI in System Settings > Privacy & Security > Accessibility.\n\nYou can still use Mimo AI from the menu bar."
+        alert.informativeText = "To use the global Option+Space shortcut, please grant accessibility permissions to PopAI in System Settings > Privacy & Security > Accessibility.\n\nYou can still use PopAI from the menu bar."
         alert.alertStyle = .informational
         alert.addButton(withTitle: "Open System Settings")
         alert.addButton(withTitle: "OK")

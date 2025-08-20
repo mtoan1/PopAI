@@ -211,6 +211,11 @@ struct MiniPopupView: View {
             }
         }
         .frame(width: 500, height: 50)
+        .glassEffect(
+            backgroundColor: theme.primaryBackground,
+            opacity: 0.98,
+            blur: 10
+        )
         .cornerRadius(12)
         .overlay(
             RoundedRectangle(cornerRadius: 12)

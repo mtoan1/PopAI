@@ -284,7 +284,7 @@ struct NoAPIKeyWarningView: View {
                     .foregroundColor(theme.primaryText)
             }
             
-            Text("To use Mimo AI, you need to configure API keys for at least one AI provider. Click the menu bar icon and select Settings to add your keys.")
+            Text("To use PopAI, you need to configure API keys for at least one AI provider. Click the menu bar icon and select Settings to add your keys.")
                 .font(.system(size: 13))
                 .foregroundColor(theme.secondaryText)
                 .lineLimit(nil)

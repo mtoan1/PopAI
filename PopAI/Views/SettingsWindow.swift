@@ -36,7 +36,7 @@ class SettingsWindow: NSObject, NSWindowDelegate {
                 defer: false
             )
             
-            window?.title = "Mimo AI Settings"
+            window?.title = "PopAI Settings"
             window?.delegate = self
             window?.isReleasedWhenClosed = false // Important: prevent auto-release
         }
@@ -65,7 +65,7 @@ struct SettingsHeader: View {
                 .font(.title2)
                 .foregroundColor(Color(hex: "FF00FF"))
             
-            Text("Mimo AI Settings")
+            Text("PopAI Settings")
                 .font(.title2)
                 .fontWeight(.semibold)
             
